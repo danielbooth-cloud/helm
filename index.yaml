@@ -2,6 +2,15 @@ apiVersion: v1
 entries:
   sveltos-bootstrap:
   - apiVersion: v2
+    created: "2026-12-23T07:36:08.617257153Z"
+    description: Native Sveltos profiles for the common cluster bootstrap
+    digest: 03c05ee0068965d3093a3e3b6b894550d9a6635e38d9f177d51d03eb4cf0ece3
+    name: sveltos-bootstrap
+    type: application
+    urls:
+    - https://github.com/danielbooth-cloud/helm/releases/download/sveltos-bootstrap-0.1.45/sveltos-bootstrap-0.1.45.tgz
+    version: 0.1.45
+  - apiVersion: v2
     created: "2026-11-20T12:41:06.474346846Z"
     description: Native Sveltos profiles for the common cluster bootstrap
     digest: 9ff7045919f89ef0d60c8d1f55c59b77026184bc8a0f93ef00dc3ad45561e125
@@ -411,4 +420,4 @@ entries:
     urls:
     - https://github.com/danielbooth-cloud/helm/releases/download/universal-0.1.24/universal-0.1.24.tgz
     version: 0.1.24
-generated: "2026-11-20T12:41:06.474579486Z"
+generated: "2026-12-23T07:36:08.617526495Z"
