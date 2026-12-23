@@ -1253,6 +1253,8 @@ applicationValues:
     # The chart's default profile plus an opt-out: pods or namespaces labelled
     # bootstrap.projectsveltos.io/descheduler=false are never evicted. Lists replace, so the whole profile is restated.
     deschedulerPolicy:
+      # Idle control planes count as free room, so pods that tolerate their taint but must run on workers were evicted on every run.
+      nodeSelector: "!node-role.kubernetes.io/control-plane"
       profiles:
         - name: default
           pluginConfig:
